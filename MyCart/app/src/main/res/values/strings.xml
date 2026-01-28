@@ -1,0 +1,229 @@
+<resources>
+    <string name="app_name">MyCart</string>
+
+    <!-- Login & Register -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="name">Nama</string>
+    <string name="phone">Telepon</string>
+    <string name="address">Alamat</string>
+    <string name="register">Register</string>
+    <string name="admin_title">Halaman Admin</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Konfirmasi Password</string>
+    <string name="btn_register">Daftar</string>
+    <string name="btn_login">Login</string>
+
+    <string name="hint_name">Nama</string>
+    <string name="hint_phone">Nomor HP</string>
+    <string name="hint_address">Alamat</string>
+
+    <!-- product activity -->
+    <string name="navigation_drawer_open">Buka menu</string>
+    <string name="navigation_drawer_close">Tutup menu</string>
+    <string name="title_products">Daftar Produk</string>
+
+
+    <!-- drawer menu -->
+    <string name="menu_cart">Keranjang</string>
+    <string name="menu_checkout">Checkout</string>
+    <string name="menu_profile">Profil</string>
+    <string name="menu_logout">Logout</string>
+
+
+    <string name="product_name">Nama Produk</string>
+    <string name="product_price">Rp0</string>
+    <string name="product_old_price">Rp0</string>
+    <string name="product_image">Gambar Produk</string>
+
+    <!-- Item Product -->
+    <string name="product_image_desc">Gambar produk</string>
+    <string name="product_description">Deskripsi singkat produk</string>
+    <string name="product_name_placeholder">Nama Produk</string>
+    <string name="product_description_placeholder">Deskripsi produk</string>
+    <string name="price_placeholder">Rp 0</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Hapus</string>
+
+
+    <!-- Admin Dashboard -->
+    <string name="nav_product_list">Product List</string>
+    <string name="nav_add_product">Add Product</string>
+    <string name="nav_manage_users">Manage Users</string>
+    <string name="selamat_datang_admin">Selamat datang Admin</string>
+    <string name="title_dashboard_admin">Dashboard Admin</string>
+    <string name="login_as_admin">Login sebagai Admin</string>
+
+
+    <!-- Main Dashboard -->
+    <string name="welcome_message">Selamat datang, %1$s!</string>
+    <string name="products">Produk</string>
+    <string name="cart">Keranjang</string>
+    <string name="checkout">Checkout</string>
+    <string name="profile">Profil</string>
+    <string name="admin_page">Halaman Admin</string>
+    <string name="login_sebagai_admin">Login sebagai Admin</string>
+
+    <!-- tambahkan ke res/values/strings.xml -->
+    <string name="add_product">Tambah Produk</string>
+    <string name="product_list_title">Daftar Produk</string>
+    <string name="confirm_delete_title">Konfirmasi</string>
+    <string name="confirm_delete_message">Yakin ingin menghapus produk ini?</string>
+    <string name="yes">Ya</string>
+    <string name="no">Tidak</string>
+
+    <string name="sample_product_name">Nama Produk</string>
+    <string name="sample_price">Rp 0</string>
+    <string name="product_price_placeholder">Rp 0</string>
+
+    <!-- Untuk item_admin_product.xml -->
+    <string name="edit_product">Tombol edit produk</string>
+    <string name="delete_product">Tombol hapus produk</string>
+
+    <!-- Edit Product Strings -->
+    <string name="hint_product_name">Nama Produk</string>
+    <string name="hint_product_description">Deskripsi</string>
+    <string name="hint_product_price">Harga</string>
+    <string name="hint_product_old_price">Harga Lama</string>
+    <string name="hint_product_category">Kategori</string>
+    <string name="btn_save_changes">Simpan Perubahan</string>
+
+    <string name="hint_description">Deskripsi Produk</string>
+    <string name="hint_price">Harga</string>
+    <string name="hint_old_price">Harga Lama (opsional)</string>
+    <string name="hint_category">Kategori</string>
+    <string name="hint_image_url">URL Gambar (opsional)</string>
+    <string name="btn_add_product">Tambah Produk</string>
+    <string name="btn_choose_image">Pilih Gambar</string>
+    <string name="desc_image_preview">Preview Gambar Produk</string>
+    <string name="btn_save_product">Simpan Produk</string>
+    <string name="logout">Logout</string>
+    <string name="admin_name">Admin</string>
+    <string name="admin_photo">Foto Admin</string>
+    <string name="nav_admin_product_list">Daftar Produk</string>
+    <string name="nav_admin_manage_users">Manage Users</string>
+    <string name="nama_user">Nama User</string>
+    <string name="email_example_com">email@example.com</string>
+    <string name="role">Role</string>
+    <string name="user_name">User Name</string>
+    <string name="user_email">email@example.com</string>
+    <string name="user_role">Role</string>
+    <string name="delete_user">Delete User</string>
+    <string name="_100_produk">100+ Produk</string>
+    <string name="produk">Produk</string>
+    <string name="card_icon">Card icon</string>
+    <string name="title">Title</string>
+    <string name="stat">Stat</string>
+    <string name="card_title">Card</string>
+    <string name="card_icon_desc">Card Icon</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="decrease_qty">Kurangi jumlah</string>
+    <string name="increase_qty">Tambah jumlah</string>
+    <string name="remove_item">Hapus item</string>
+    <string name="cart_product_name">Nama Produk</string>
+    <string name="cart_product_price">Rp 0</string>
+    <string name="cart_quantity">1</string>
+    <string name="total_rp0">Total: Rp0</string>
+
+    <!-- Item Cart Strings -->
+    <string name="cart_decrease">Kurangi</string>
+    <string name="cart_increase">Tambah</string>
+    <string name="cart_quantity_default">1</string>
+    <string name="cart_price_default">Rp0</string>
+    <string name="cart_remove">Hapus</string>
+
+    <!-- Cart Activity -->
+    <string name="cart_title">Keranjang Belanja</string>
+    <string name="cart_empty">Keranjang masih kosong</string>
+    <string name="cart_checkout">Checkout</string>
+    <string name="cart_continue_shopping">Lanjut Belanja</string>
+
+    <!-- Cart Labels -->
+    <string name="empty_cart">Keranjang kosong</string>
+
+    <!-- Item Cart Actions -->
+    <string name="action_increase">Tambah</string>
+    <string name="action_decrease">Kurangi</string>
+    <string name="action_delete">Hapus</string>
+
+    <!-- Dummy text yang tadinya hardcoded -->
+    <string name="default_product_name">Nama Produk</string>
+    <string name="default_product_price">Rp0</string>
+    <string name="default_quantity">1</string>
+
+    <!-- Toast / Messages -->
+    <string name="msg_item_removed">%1$s dihapus</string>
+    <string name="msg_quantity_updated">Jumlah berhasil diperbarui</string>
+    <string name="msg_quantity_failed">Gagal update jumlah</string>
+
+    <!-- format harga baru -->
+    <string name="price_format_str">Rp %s</string>
+    <string name="price_format_int">Rp %,d</string>
+    <string name="price_format_double">Rp %,.2f</string>
+
+    <!-- format harga lama -->
+    <string name="old_price_format">Rp %.2f</string>
+
+    <!-- Label untuk item_cart -->
+    <string name="cart_subtotal">Rp 0</string>
+    <string name="desc_decrease_qty">Kurangi</string>
+    <string name="desc_increase_qty">Tambah</string>
+    <string name="desc_remove_cart">Hapus</string>
+
+    <!-- ContentDescription untuk image produk -->
+    <string name="product_image_description">Gambar Produk</string>
+
+
+    <string name="login_first">Silakan login terlebih dahulu</string>
+    <string name="added_to_cart">%1$s ditambahkan ke cart (Qty: %2$d)</string>
+    <string name="failed_to_add">Gagal menambahkan %1$s: %2$s</string>
+    <string name="parse_cart_failed">Gagal parsing data cart</string>
+    <string name="fetch_cart_failed">Gagal ambil data cart</string>
+    <string name="cart_total">Total: Rp %1$.2f</string>
+
+    <string name="cart_total_format">Rp%.0f</string>
+
+    <!-- Format string dengan String (%s), dipakai untuk harga terformat (Rp10.000,00) -->
+    <string name="cart_unit_price">Harga satuan: %s</string>
+
+    <!-- Format string dengan Integer (%d), kalau mau pakai angka mentah (misal: 10000) -->
+    <string name="cart_unit_price_int">Harga satuan: Rp%d</string>
+
+
+    <string name="checkout_title">Checkout</string>
+    <string name="total_label">Total:</string>
+    <string name="total_default">Rp0</string>
+    <string name="btn_place_order">Buat Pesanan</string>
+    <string name="pesanan_berhasil">Pesanan berhasil!</string>
+
+    <!-- Checkout -->
+    <string name="checkout_message">Daftar belanja anda</string>
+    <string name="checkout_total_default">Total: Rp0</string>
+    <string name="btn_back_to_cart">Kembali ke Keranjang</string>
+    <string name="btn_confirm_order">Buat Pesanan</string>
+    <string name="rp_0">Rp 0</string>
+    <string name="qty_1">Qty: 1</string>
+    <string name="nama_produk">Nama Produk</string>
+    <string name="foto_profil">Foto Profil</string>
+
+    <string name="email_user">email@example.com</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="ganti_password">Ganti Password</string>
+    <string name="password_baru">Password Baru</string>
+    <string name="simpan">Simpan</string>
+    <string name="password_lama">Password Lama</string>
+    <string name="nama">Nama</string>
+    <string name="konfirmasi_password">konfirmasi password</string>
+    <string name="phone_user">phone user</string>
+    <string name="address_user">address user</string>
+
+    <string name="cart_total_label">Total: Rp0</string>
+    <string name="dompet_saya">Dompet Saya</string>
+    <string name="top_up_saldo">Top Up Saldo</string>
+    <string name="lihat_riwayat">Lihat Riwayat</string>
+    <string name="saldo_dompet_kamu">Saldo Dompet Kamu</string>
+</resources>
+
+

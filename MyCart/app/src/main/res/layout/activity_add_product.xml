@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_layout_add_product"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Konten utama -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <!-- Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar_add_product"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:title="@string/nav_add_product"
+            android:titleTextColor="@android:color/white"/>
+
+        <!-- ScrollView form input -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <!-- Nama Produk -->
+                <EditText
+                    android:id="@+id/etName"
+                    android:hint="@string/hint_name"
+                    android:inputType="textPersonName"
+                    android:autofillHints="name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Deskripsi Produk -->
+                <EditText
+                    android:id="@+id/etDescription"
+                    android:hint="@string/hint_description"
+                    android:inputType="textMultiLine"
+                    android:autofillHints="none"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Harga -->
+                <EditText
+                    android:id="@+id/etPrice"
+                    android:hint="@string/hint_price"
+                    android:inputType="numberDecimal"
+                    android:autofillHints="none"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Harga Lama -->
+                <EditText
+                    android:id="@+id/etOldPrice"
+                    android:hint="@string/hint_old_price"
+                    android:inputType="numberDecimal"
+                    android:autofillHints="none"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Kategori -->
+                <EditText
+                    android:id="@+id/etCategory"
+                    android:hint="@string/hint_category"
+                    android:inputType="text"
+                    android:autofillHints="none"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Tombol Pilih Gambar -->
+                <Button
+                    android:id="@+id/btnChooseImage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_choose_image"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="8dp"/>
+
+                <!-- Preview Gambar -->
+                <ImageView
+                    android:id="@+id/imgPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="@string/desc_image_preview"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- URL Gambar opsional -->
+                <EditText
+                    android:id="@+id/etImageUrl"
+                    android:hint="@string/hint_image_url"
+                    android:inputType="textUri"
+                    android:autofillHints="none"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@android:color/black"
+                    android:textColorHint="@android:color/darker_gray"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Tombol Simpan -->
+                <Button
+                    android:id="@+id/btnAddProduct"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_save_product"
+                    android:minHeight="48dp"
+                    android:padding="12dp"
+                    android:textColor="@android:color/white"
+                    android:backgroundTint="@android:color/holo_green_dark"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- ProgressBar -->
+                <ProgressBar
+                    android:id="@+id/progressBar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:visibility="gone"
+                    style="?android:attr/progressBarStyleLarge"/>
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!-- Navigation Drawer -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigation_view_add_product"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/admin_nav_menu"
+        app:headerLayout="@layout/nav_header_admin"/>
+</androidx.drawerlayout.widget.DrawerLayout>
